@@ -1,0 +1,8 @@
+{
+  "features": [
+    "glucose",
+    "hba1c",
+    "bmi",
+    "age"
+  ]
+}

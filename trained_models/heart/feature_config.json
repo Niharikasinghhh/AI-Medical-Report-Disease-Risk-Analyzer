@@ -1,0 +1,11 @@
+{
+  "features": [
+    "age",
+    "sex",
+    "cholesterol",
+    "blood_pressure_systolic",
+    "bmi",
+    "glucose",
+    "smoking_status"
+  ]
+}

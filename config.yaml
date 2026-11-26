@@ -1,0 +1,71 @@
+app:
+  name: AI Medical Report Disease Risk Analyzer
+  environment: development
+  debug: false
+paths:
+  upload_directory: data_storage/uploads
+  model_directory: trained_models
+  dataset_directory: datasets
+  log_directory: logs
+database:
+  url: sqlite:///data_storage/app.db
+ocr:
+  tesseract_path: C:\Program Files\Tesseract-OCR\tesseract.exe
+  language: eng
+  min_confidence: 60
+uploads:
+  max_file_size_mb: 15
+  allowed_extensions:
+  - .pdf
+  - .jpg
+  - .jpeg
+  - .png
+  - .csv
+risk_thresholds:
+  low_max: 0.33
+  moderate_max: 0.66
+models:
+  registry:
+  - name: diabetes_risk
+    required_features:
+    - glucose
+    - hba1c
+    - bmi
+    - age
+  - name: heart_disease_risk
+    required_features:
+    - age
+    - sex
+    - cholesterol
+    - blood_pressure_systolic
+    - bmi
+    - glucose
+    - smoking_status
+  - name: anemia_risk
+    required_features:
+    - hemoglobin
+    - rbc
+    - hematocrit
+    - mcv
+    - mch
+    - mchc
+  - name: kidney_disease_risk
+    required_features:
+    - creatinine
+    - bun
+    - hemoglobin
+    - glucose
+  - name: liver_disease_risk
+    required_features:
+    - alt
+    - ast
+    - alp
+    - bilirubin
+    - albumin
+    - total_protein
+disclaimer: 'Important: This application is an educational ML screening tool and does
+  not provide a medical diagnosis. Results should not be used for self-diagnosis or
+  treatment decisions. Please consult a qualified healthcare professional for proper
+  interpretation of medical reports.
+
+  '

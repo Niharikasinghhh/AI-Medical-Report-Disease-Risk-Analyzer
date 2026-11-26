@@ -1,0 +1,10 @@
+{
+  "features": [
+    "alt",
+    "ast",
+    "alp",
+    "bilirubin",
+    "albumin",
+    "total_protein"
+  ]
+}

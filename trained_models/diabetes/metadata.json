@@ -1,0 +1,126 @@
+{
+  "model_name": "diabetes_risk",
+  "algorithm": "RandomForest",
+  "version": "2.0",
+  "training_dataset": "diabetes.csv",
+  "features": [
+    "glucose",
+    "hba1c",
+    "bmi",
+    "age"
+  ],
+  "training_date": "2026-11-10T15:32:01.497245",
+  "selection_metric": "Cross-validation F2-score",
+  "class_weighting": "Balanced",
+  "metrics": {
+    "model": "RandomForest",
+    "accuracy": 0.8940717628705148,
+    "balanced_accuracy": 0.9017022655175605,
+    "precision": 0.45030603322646456,
+    "recall": 0.9109669811320755,
+    "f1": 0.6026916325336454,
+    "f2": 0.7562408223201175,
+    "roc_auc": 0.9747027372425756,
+    "confusion_matrix": [
+      [
+        15648,
+        1886
+      ],
+      [
+        151,
+        1545
+      ]
+    ],
+    "cv_f2": 0.7656556366133772,
+    "best_parameters": {
+      "clf__max_depth": 10,
+      "clf__n_estimators": 120
+    }
+  },
+  "comparison": [
+    {
+      "model": "LogisticRegression",
+      "accuracy": 0.8772750910036401,
+      "balanced_accuracy": 0.8754486902535451,
+      "precision": 0.4084390512961942,
+      "recall": 0.8732311320754716,
+      "f1": 0.5565576850807967,
+      "f2": 0.7113352545629202,
+      "roc_auc": 0.9580126233183616,
+      "confusion_matrix": [
+        [
+          15389,
+          2145
+        ],
+        [
+          215,
+          1481
+        ]
+      ],
+      "cv_f2": 0.7180190009624748,
+      "best_parameters": {
+        "clf__C": 0.1
+      }
+    },
+    {
+      "model": "RandomForest",
+      "accuracy": 0.8940717628705148,
+      "balanced_accuracy": 0.9017022655175605,
+      "precision": 0.45030603322646456,
+      "recall": 0.9109669811320755,
+      "f1": 0.6026916325336454,
+      "f2": 0.7562408223201175,
+      "roc_auc": 0.9747027372425756,
+      "confusion_matrix": [
+        [
+          15648,
+          1886
+        ],
+        [
+          151,
+          1545
+        ]
+      ],
+      "cv_f2": 0.7656556366133772,
+      "best_parameters": {
+        "clf__max_depth": 10,
+        "clf__n_estimators": 120
+      }
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.8743629745189807,
+      "balanced_accuracy": 0.8967531881455113,
+      "precision": 0.4065905552672548,
+      "recall": 0.9239386792452831,
+      "f1": 0.5646846846846847,
+      "f2": 0.7365106222974244,
+      "roc_auc": 0.9728880015592347,
+      "confusion_matrix": [
+        [
+          15247,
+          2287
+        ],
+        [
+          129,
+          1567
+        ]
+      ],
+      "cv_f2": 0.7487248269204451,
+      "best_parameters": {
+        "clf__learning_rate": 0.05,
+        "clf__max_depth": 3,
+        "clf__n_estimators": 120
+      }
+    }
+  ],
+  "notes": "Educational screening model. Not clinically validated. Performance must be independently validated before use.",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "xgboost": "3.1.3",
+    "joblib": "1.5.3"
+  }
+}
